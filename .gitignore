@@ -1,0 +1,43 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# -------------------------
+# Data & databases (DO NOT COMMIT)
+# -------------------------
+data/
+duckdb.db
+duckdb.db.wal
+duckdb.db.tmp
+*.parquet
+*.csv
+
+# -------------------------
+# Modeling artifacts
+# -------------------------
+*.pkl
+*.joblib
+*.npy
+
+# -------------------------
+# Power BI / reports
+# -------------------------
+*.pbix
+
+# -------------------------
+# Notebooks & misc
+# -------------------------
+.ipynb_checkpoints/
+*.log
+
+# -------------------------
+# OS
+# -------------------------
+.DS_Store
+Thumbs.db
