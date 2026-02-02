@@ -41,3 +41,4 @@ duckdb.db.tmp
 # -------------------------
 .DS_Store
 Thumbs.db
+debug_error.png
